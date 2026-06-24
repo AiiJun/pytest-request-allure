@@ -1,0 +1,11 @@
+[32mINFO    [0m root:base_api.py:28 请求接口，获取token————
+[32mINFO    [0m root:base_api.py:11 开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:1062 Starting new HTTPS connection (1): qyapi.weixin.qq.com:443
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://qyapi.weixin.qq.com:443 "GET /cgi-bin/gettoken?corpid=ww323328f55777b443&corpsecret=4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk HTTP/1.1" 200 277
+[32mINFO    [0m root:base_api.py:18 接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+[32mINFO    [0m root:base_api.py:32 token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+[32mINFO    [0m root:test_org.py:23 开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+[32mINFO    [0m root:base_api.py:11 开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:1062 Starting new HTTPS connection (1): qyapi.weixin.qq.com:443
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://qyapi.weixin.qq.com:443 "POST /cgi-bin/department/create?access_token=mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA HTTP/1.1" 200 213
+[32mINFO    [0m root:base_api.py:18 接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782279385404101208692427], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}

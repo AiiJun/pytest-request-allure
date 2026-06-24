@@ -1,0 +1,288 @@
+2026-06-24 13:04:32,247|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:04:33,201|INFO|read_yaml.py|5|读取测试数据, 数据文件为：d:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:04:33,239|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:04:33,240|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:04:33,467|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:04:33,469|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:04:33,471|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:04:33,472|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:04:33,676|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782277476617233279144012], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:04:33,949|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符 *，报错信息是否正确
+2026-06-24 13:04:33,949|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:04:34,131|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782277476196730723129766], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:04:34,145|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:04:34,145|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:04:34,379|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782277476194173964615581], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:04:34,478|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:04:37,071|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:10:42,654|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:10:43,579|INFO|read_yaml.py|5|读取测试数据, 数据文件为：d:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:10:43,622|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:10:43,622|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:10:43,882|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:10:43,882|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:10:43,883|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:10:43,884|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:10:44,082|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782277846035892408383535], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:10:44,355|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符 *，报错信息是否正确
+2026-06-24 13:10:44,356|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:10:44,553|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782277847353653082693511], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:10:44,560|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:10:44,561|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:10:44,797|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782277847609112170836394], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:10:44,888|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:10:57,147|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:17:52,321|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:17:53,243|INFO|read_yaml.py|5|读取测试数据, 数据文件为：d:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:17:53,286|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:17:53,286|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:17:53,552|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:17:53,553|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:17:53,554|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:17:53,554|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:17:53,768|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278276496741385192372], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:17:54,031|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:17:54,032|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:17:54,187|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278276496743498542823], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:17:54,200|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:17:54,200|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:17:54,455|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278277035893168310448], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:17:54,464|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:17:54,464|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:17:54,700|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60003,"errmsg":"department not found, hint: [1782278277501860149264244], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60003"}
+2026-06-24 13:17:54,814|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:17:57,373|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:19:19,239|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:19:20,070|INFO|read_yaml.py|5|读取测试数据, 数据文件为：d:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:19:20,114|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:19:20,114|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:19:20,391|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:19:20,391|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:19:20,393|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:19:20,393|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:19:20,639|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278363356211377469491], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:19:20,649|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:19:20,649|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:19:20,859|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278363199950580441645], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:19:20,867|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:19:20,867|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:19:21,041|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278363201851940228473], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:21,307|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:19:21,308|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'id': 3}}
+2026-06-24 13:19:21,483|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278364199951768610562], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:21,586|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:19:24,114|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:19:52,867|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:19:53,662|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:19:53,702|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:19:53,702|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:19:53,961|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:19:53,962|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:19:53,963|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:19:53,964|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:19:54,151|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278396614672056352990], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:54,414|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:19:54,415|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:19:54,619|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278397035892660533711], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:54,633|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:19:54,633|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:19:54,812|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278397601431259303476], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:54,825|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:19:54,825|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'id': 3}}
+2026-06-24 13:19:54,991|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278397378851970473691], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:19:55,109|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:19:57,634|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:20:04,296|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:20:05,113|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:20:05,152|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:20:05,153|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:20:07,412|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:20:07,412|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:20:07,414|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:20:07,414|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:20:07,632|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278410560333014265246], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:20:07,641|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:20:07,642|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:20:07,834|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278410499301420075014], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:20:07,841|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:20:07,841|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:20:08,016|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278410601430180355120], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:20:08,267|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:20:08,267|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'id': 3}}
+2026-06-24 13:20:08,442|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278411353650874383456], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:20:08,544|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:20:11,106|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:20:20,816|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:20:21,623|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:20:21,664|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:20:21,664|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:20:23,915|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:20:23,916|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:20:23,917|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:20:23,917|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:20:24,109|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278426443031644709160], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:20:24,368|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:20:24,369|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:20:24,569|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278427417503753040716], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:20:24,577|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:20:24,577|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:20:24,810|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278427256363995937605], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:20:24,817|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:20:24,818|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'id': 3}}
+2026-06-24 13:20:25,062|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"updated"}
+2026-06-24 13:20:25,168|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:20:27,724|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:21:52,868|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:21:53,768|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:21:53,812|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:21:53,812|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:21:54,143|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:21:54,144|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:21:54,145|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:21:54,145|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:21:54,384|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278517378853466685764], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:21:54,645|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:21:54,645|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:21:54,805|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278517596310142436765], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:21:54,822|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:21:54,822|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:21:54,978|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278517025432061918647], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:21:54,992|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:21:54,992|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:21:55,161|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278517406662477623357], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:21:55,277|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:21:57,945|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:22:05,531|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:22:06,384|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:22:06,426|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:22:06,426|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:22:08,652|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:22:08,652|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:22:08,654|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:08,654|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:22:08,847|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278531196732623193730], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:22:08,858|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:22:08,858|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:22:09,032|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278531404103210963743], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:22:09,040|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:22:09,040|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:22:09,275|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278531398982774591925], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:22:09,282|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:09,282|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:22:09,452|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278532560330505705085], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:22:09,792|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:22:12,357|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:22:25,624|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:22:26,420|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:22:26,462|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:22:26,462|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:22:28,768|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:22:28,768|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:22:28,770|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:28,770|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:22:28,948|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278551560331068315563], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:22:29,210|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:22:29,210|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:22:29,386|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278552182030045071412], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:22:29,399|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:22:29,400|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:22:29,643|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278552016360275196860], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:22:29,650|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:29,651|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:22:29,842|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278552486500437918750], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:22:29,951|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:22:32,468|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:22:42,566|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:22:43,361|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:22:43,400|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:22:43,401|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:22:45,639|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:22:45,639|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:22:45,640|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:45,640|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:22:45,812|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278568398982819271670], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:22:46,065|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:22:46,065|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:22:46,277|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278568445413976680767], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:22:46,284|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:22:46,284|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:22:46,510|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278569356213163735014], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:22:46,518|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:22:46,518|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:22:46,701|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278569494182225597954], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:22:46,808|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:22:49,405|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:23:15,395|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:23:16,224|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:23:16,266|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:23:16,266|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:23:16,509|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:23:16,509|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:23:16,511|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:23:16,511|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:23:16,761|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278599025433268491062], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:23:16,771|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:23:16,771|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:23:16,966|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278599196730347157436], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:23:17,233|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:23:17,233|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:23:17,427|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278600606552827795486], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:23:17,441|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符， 报错信息是否正确
+2026-06-24 13:23:17,442|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:23:17,594|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782278600253800015462955], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:23:17,725|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:23:20,454|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:23:30,906|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:23:31,714|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:23:31,754|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:23:31,754|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:23:34,027|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:23:34,027|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:23:34,028|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:23:34,029|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:23:34,260|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278616612220171718378], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:23:34,269|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:23:34,270|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:23:34,450|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782278617499303168912473], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:23:34,457|INFO|test_org.py|22|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:23:34,457|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:23:34,660|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782278617194833976425612], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:23:34,667|INFO|test_org.py|22|开始执行测试用例: 检查更新部门时传入部门名称长度为65个字符， 报错信息是否正确
+2026-06-24 13:23:34,667|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/update,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'id': 3}}
+2026-06-24 13:23:34,846|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782278617414941401023741], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:23:34,897|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:23:37,416|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:35:30,168|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:35:31,106|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:35:31,148|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:35:31,148|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:35:31,483|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:35:31,484|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:35:31,485|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:35:31,485|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:35:31,709|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782279334396420346562056], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:35:31,717|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:35:31,717|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:35:31,920|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782279334557772594216526], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:35:31,927|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:35:31,927|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:35:32,077|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60020,"errmsg":"not allow to access from your ip, hint: [1782279334184591230642019], from ip: 117.188.45.15, more info at https://open.work.weixin.qq.com/devtool/query?e=60020"}
+2026-06-24 13:35:32,413|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:35:44,679|INFO|main.py|23|*********************测试报告生成成功*********************
+2026-06-24 13:36:19,543|INFO|main.py|17|******************开始执行接口自动化测试用例*******************
+2026-06-24 13:36:20,380|INFO|read_yaml.py|5|读取测试数据, 数据文件为：D:\testLearn\Python_\requestsDemo\caseData\mailListManage\org_manage.yaml
+2026-06-24 13:36:20,420|INFO|base_api.py|28|请求接口，获取token————
+2026-06-24 13:36:20,420|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/gettoken,请求方式：get,请求参数：{'params': {'corpid': 'ww323328f55777b443', 'corpsecret': '4Ii3uwUSjGntizkQVDWoteLwwv_SXS1O4g3G3FmxdDk'}}
+2026-06-24 13:36:22,673|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":0,"errmsg":"ok","access_token":"mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA","expires_in":7200}
+2026-06-24 13:36:22,673|INFO|base_api.py|32|token获取成功，值为：mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA
+2026-06-24 13:36:22,675|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+2026-06-24 13:36:22,675|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五', 'parentid': 1}}
+2026-06-24 13:36:22,877|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":40058,"errmsg":"name exceed max utf8 words 64. invalid Request Parameter, hint: [1782279385404101208692427], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=40058"}
+2026-06-24 13:36:22,897|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+2026-06-24 13:36:22,897|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '这是包含特殊字符的部门名称*', 'parentid': 1}}
+2026-06-24 13:36:23,093|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60009,"errmsg":"department name include invalid char, hint: [1782279385486501412806281], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60009"}
+2026-06-24 13:36:23,100|INFO|test_org.py|23|开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+2026-06-24 13:36:23,100|INFO|base_api.py|11|开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+2026-06-24 13:36:23,330|INFO|base_api.py|18|接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782279385593751949712733], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}
+2026-06-24 13:36:23,379|INFO|main.py|19|******************接口自动化测试用例执行完成*******************
+2026-06-24 13:36:25,923|INFO|main.py|23|*********************测试报告生成成功*********************

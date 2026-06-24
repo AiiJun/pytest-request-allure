@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","202","检查创建部门时传入部门名称长度为65个字符，报错信息是否正确","case.mailListManage","2026-06-24","passed","2026-06-24","Test_Org","test_org","",""
+"","197","检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确","case.mailListManage","2026-06-24","passed","2026-06-24","Test_Org","test_org","",""
+"","231","检查创建部门时传入重复的部门名称，报错信息是否正确","case.mailListManage","2026-06-24","passed","2026-06-24","Test_Org","test_org","",""

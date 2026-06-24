@@ -1,0 +1,5 @@
+[32mINFO    [0m root:test_org.py:23 开始执行测试用例: 检查创建部门时传入重复的部门名称，报错信息是否正确
+[32mINFO    [0m root:base_api.py:11 开始请求接口：https://qyapi.weixin.qq.com/cgi-bin/department/create,请求方式：post,请求参数：{'json': {'name': '一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四', 'parentid': 1}}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:1062 Starting new HTTPS connection (1): qyapi.weixin.qq.com:443
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://qyapi.weixin.qq.com:443 "POST /cgi-bin/department/create?access_token=mqfsSI8Y66CVCAkjGAoxjn1Sh2t42aUhU1hhJHgq4bvGcQTluN8pkIc7HkKcVbJ_orI6PbtgpIAE69iDMrigL3YyESutKKjSrG6QZRG5BbyohOq8hferY6k0n6MBotuwYQZgs7h-JHOTjIerZ8YOkBQfTIjbRSBqB-RicNs-jrjc8Kem1Q1PStqM_KqbDvreCk4eNt5hitrpUjjiQ6SKWA HTTP/1.1" 200 175
+[32mINFO    [0m root:base_api.py:18 接口请求成功，响应信息为：{"errcode":60008,"errmsg":"department existed, hint: [1782279385593751949712733], from ip: 117.188.59.205, more info at https://open.work.weixin.qq.com/devtool/query?e=60008"}

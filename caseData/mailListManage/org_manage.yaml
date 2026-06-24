@@ -1,0 +1,39 @@
+- title: 检查创建部门时传入部门名称长度为65个字符，报错信息是否正确
+  key_word: create_org
+  method: post
+  url: https://qyapi.weixin.qq.com/cgi-bin/department/create
+  json_data:
+    name: 一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五
+    parentid: 1
+  expect: 40058
+  type: error
+
+- title: 检查创建部门时传入部门名称包含特殊字符*，报错信息是否正确
+  key_word: create_org
+  method: post
+  url: https://qyapi.weixin.qq.com/cgi-bin/department/create
+  json_data:
+    name: 这是包含特殊字符的部门名称*
+    parentid: 1
+  expect: 60009
+  type: error
+
+- title: 检查创建部门时传入重复的部门名称，报错信息是否正确
+  key_word: create_org
+  method: post
+  url: https://qyapi.weixin.qq.com/cgi-bin/department/create
+  json_data:
+    name: 一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四
+    parentid: 1
+  expect: 60008
+  type: error
+
+- title: 检查更新部门时传入部门名称长度为65个字符， 报错信息是否正确
+  key_word: update_org
+  method: post
+  url: https://qyapi.weixin.qq.com/cgi-bin/department/update
+  json_data:
+    name: 一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五六七八九十一二三四五
+    id: 3
+  expect: 40058
+  type: error
